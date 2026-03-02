@@ -4,7 +4,7 @@ API Flask para geração de arquivos Excel (.xlsx) dinamicamente.
 
 ## Estrutura do projeto
 
-redmin/
+Excel/
 ├── .gitignore
 ├── passenger_wsgi.py
 ├── requirements.txt
@@ -22,7 +22,7 @@ redmin/
 
 1. Clonar o repositório
 ```bash
-git clone <URL_DO_REPO>
+git clone https://github.com/TomasRita/Api_Excel
 cd redmin
 ```
 
@@ -56,7 +56,7 @@ Gera Excel a partir de JSON.
 **Exemplo JSON:**
 ```json
 {
-  "title": "Teste",
+  "title": "Excel",
   "columns": [{"field":"a","label":"A","group":"original"}],
   "rows": [{"a":"valor1"}]
 }
